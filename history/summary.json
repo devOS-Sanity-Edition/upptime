@@ -13,7 +13,7 @@
     "time": 798,
     "timeDay": 0,
     "timeWeek": 0,
-    "timeMonth": 601,
+    "timeMonth": 603,
     "timeYear": 798,
     "dailyMinutesDown": {
       "2026-11-22": 413
@@ -33,7 +33,7 @@
     "time": 152,
     "timeDay": 0,
     "timeWeek": 0,
-    "timeMonth": 117,
+    "timeMonth": 121,
     "timeYear": 152,
     "dailyMinutesDown": {}
   },
@@ -51,7 +51,7 @@
     "time": 602,
     "timeDay": 0,
     "timeWeek": 0,
-    "timeMonth": 597,
+    "timeMonth": 603,
     "timeYear": 602,
     "dailyMinutesDown": {}
   },
@@ -69,7 +69,7 @@
     "time": 798,
     "timeDay": 0,
     "timeWeek": 0,
-    "timeMonth": 677,
+    "timeMonth": 685,
     "timeYear": 798,
     "dailyMinutesDown": {}
   },
@@ -79,18 +79,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/unitymultiplayer.online.ico",
     "slug": "unity-hotspot",
     "status": "down",
-    "uptime": "71.58%",
+    "uptime": "71.31%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "71.58%",
+    "uptimeYear": "71.31%",
     "time": 1022,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 1022,
     "dailyMinutesDown": {
-      "2026-12-15": 1159,
+      "2026-12-16": 697,
+      "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 1440,
